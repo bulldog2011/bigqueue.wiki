@@ -121,4 +121,5 @@ Average Testing Time(ms) : 12044
 
 1. Sequential test means produce first then consume, Mixed test means produce and consume concurrently.
 2. Performance test program is [here](https://github.com/bulldog2011/bigqueue/blob/master/src/test/java/com/leansoft/bigqueue/perf/BigQueuePerfTest.java).
+3. The full hardware spec for benchmark is [here](http://bulldog2011.github.com/lab/).
 
